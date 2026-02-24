@@ -1,0 +1,55 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+#parent {
+	text-align: center;
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+#calendar {
+	display: inline-block;
+}
+#calendar td, #calendar th {
+	padding: 5px 12px;
+	border: 1px solid rgb(0, 0, 0);
+	text-align: center;
+    background: rgba(255, 255, 255, 0.05);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    transform: scale(1.07);
+}
+#calendar .nav, #calendar .info {
+    text-align: center;
+    background: #ffffff;
+    color: #764ba2;
+    border: none;
+    padding: 10px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+    font-size: 150%;
+}
+#calendar a {
+	color: #764ba2;
+	font-size: 150%;
+	text-decoration: none;
+    margin: 19%;
+}
+#calendar a:hover {
+	color: red;
+    font-size: 95%;
+}
+
+#calendar .active {
+	color: red;
+}
